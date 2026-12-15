@@ -1,0 +1,19 @@
+{
+  "name": "World Hobbies Atlas",
+  "short_name": "Hobbies Atlas",
+  "description": "Hobbies and pastimes from around the world: crafts and handicrafts, needlework and stitches, collecting, outdoor activities and dances, plus beginner how-to guides for knitting, origami, gardening, drawing, photography, bread, juggling and collecting.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
